@@ -208,15 +208,4 @@ flowchart TD
 - Not memorising the polysaccharide comparison table
 - Practise drawing Fischer → Haworth projections
 
----
 
-**Hali**, these notes are now cleaner with more visual diagrams for better understanding and recall.
-
-You can add more topics later as discussed. The structure is flexible.
-
-Want me to generate the **PDF** version now, or make any adjustments first? 
-
-Just say the word! 💪
-
----
-*Generated with improved biochem-study-notes-helper skill + more diagrams*
